@@ -1,0 +1,35 @@
+name: flutter_smart_suggestions
+description: Context-aware input suggestions and autocomplete for Flutter applications
+version: 0.0.1
+homepage: https://github.com/Dhia-Bechattaoui/flutter_smart_suggestions
+repository: https://github.com/Dhia-Bechattaoui/flutter_smart_suggestions
+issue_tracker: https://github.com/Dhia-Bechattaoui/flutter_smart_suggestions/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  test: ^1.0.0
+  mockito: ^5.0.0
+  build_runner: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+# Platform support
+platforms:
+  android:
+  ios:
+  web:
+  windows:
+  macos:
+  linux:
